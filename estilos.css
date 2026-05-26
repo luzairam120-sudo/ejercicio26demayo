@@ -1,0 +1,15 @@
+.listas-sin{
+    list-style-type: none;
+}
+.listas-circulos{
+    list-style-type: circle;
+}
+.listas-cuadrados{
+    list-style-type: square;
+}
+.listas-romanos{
+    list-style-type: lower-roman;
+}
+.listas-griegos{
+    list-style-type: lower-greek;
+}
